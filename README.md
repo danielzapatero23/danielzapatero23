@@ -37,4 +37,4 @@ Welcome to my GitHub! I'm a junior software developer focused on ERP customizati
 
 📍 Burgos, Spain  
 📧 danielzapatero23@gmail.com  
-💼 [linkedin.com/in/daniel-zapatero-flores-136576389](https://linkedin.com/in/daniel-zapatero-flores-136576389)
+💼 [linkedin.com/in/danielzapaterof](https://www.linkedin.com/in/danielzapaterof)
